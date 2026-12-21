@@ -55,7 +55,7 @@
   "sass": "scss/bootstrap.scss",
   "style": "dist/css/bootstrap.css",
   "scripts": {
-    "start": "npm-run-all --parallel watch docs-serve",
+    "start": "node init && npm-run-all --parallel watch docs-serve",
     "bundlewatch": "bundlewatch --config .bundlewatch.config.json",
     "bundlewatch:fix": "node build/bundlewatch-fix.mjs",
     "bundlewatch:table": "node build/bundlewatch-table.mjs",
@@ -184,7 +184,7 @@
     "remark": "^15.0.1",
     "remark-html": "^16.0.1",
     "rolldown": "1.2.0",
-    "sass": "^1.103.1",
+    "sass": "^2.2.0",
     "sass-true": "^10.1.0",
     "sharp": "^0.35.6",
     "shelljs": "^0.10.0",
@@ -208,6 +208,7 @@
     ".browserslistrc"
   ],
   "overrides": {
-    "re2js": "^2.8.7"
+    "re2js": "^2.8.7",
+    "sass": "$sass"
   }
 }
